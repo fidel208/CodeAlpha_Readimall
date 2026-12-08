@@ -41,11 +41,11 @@ function Footer() {
                   </Link>
                 </div>
               </div>
-              <div className="shop">
+              <div className="link-div">
                 <h3>Shop</h3>
                 <ul>
                   <li>
-                    <Link>All categries</Link>
+                    <Link>All categories</Link>
                   </li>
                   <li>
                     <Link>New arrrivals</Link>
@@ -55,7 +55,7 @@ function Footer() {
                   </li>
                 </ul>
               </div>
-              <div className="company">
+              <div className="link-div">
                 <h3>Company</h3>
                 <ul>
                   <li>
@@ -66,7 +66,7 @@ function Footer() {
                   </li>
                 </ul>
               </div>
-              <div className="support">
+              <div className="link-div">
                 <h3>Support</h3>
                 <ul>
                   <li>

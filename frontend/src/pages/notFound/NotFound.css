@@ -1,0 +1,36 @@
+.not-found {
+  height: 70dvh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.not-found-div {
+  width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.not-found h1 {
+  font-size: 30px;
+}
+.not-found p {
+  font-size: 24px;
+}
+.not-found button {
+  width: 120px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  color: white;
+  height: 40px;
+  background-color: #ae1818;
+  border-radius: 5px;
+  transition: ease 0.5s all;
+}
+.not-found button:hover {
+  background-color: #6b0e0e;
+}
