@@ -114,3 +114,53 @@ footer ul {
   flex-direction: row;
   gap: 20px;
 }
+
+@media (max-width: 1024px) {
+  .footer {
+    width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    width: 95%;
+  }
+  footer a {
+    font-size: 15px;
+  }
+  .link-div h3 {
+    font-size: 18px;
+  }
+  .subscribe {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .subscribe-words {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .sub-span {
+    height: 35px;
+  }
+  .sub-span input {
+    width: 200px;
+    font-size: 14px;
+  }
+  .sub-span button {
+    font-size: 14px;
+  }
+  .links {
+    flex-direction: column;
+    gap: 50px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .policies {
+    gap: 0;
+    justify-content: space-between;
+  }
+}

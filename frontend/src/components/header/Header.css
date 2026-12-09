@@ -9,6 +9,7 @@ header {
   backdrop-filter: blur(12px);
   position: sticky;
   top: 0;
+  border-bottom: solid 1px rgb(236, 230, 230);
 }
 .header {
   padding: 15px 0;
@@ -129,4 +130,110 @@ header nav a:hover,
 header nav a:focus,
 header nav a.active {
   border-bottom: solid 1px #18336d;
+}
+#menu-btn {
+  display: none;
+}
+.phone-search {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  header {
+    height: 10dvh;
+  }
+  .header {
+    width: 800px;
+  }
+  .search input {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    height: 12dvh;
+  }
+  .header {
+    width: 95%;
+  }
+  .header-top-left {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+  }
+  .header-top h1 {
+    font-size: 20px;
+  }
+  .header-top h1 span {
+    font-size: 20px;
+  }
+  .header-top-buttons {
+    gap: 0px;
+  }
+  .search {
+    display: none;
+  }
+  .header-top-buttons button {
+    height: 35px;
+    font-size: 13px;
+  }
+  .header-bottom button {
+    font-size: 14px;
+  }
+  .header-bottom {
+    gap: 0;
+    justify-content: space-between;
+  }
+  header nav {
+    display: none;
+  }
+  #menu-btn {
+    display: flex;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    background-color: #f0f0fe;
+    color: #18336d;
+  }
+  #menu-btn:hover {
+    color: #923f08;
+  }
+  .phone-search {
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+  }
+  .phone-search input {
+    width: 200px;
+    padding: 8px;
+    font-size: 14px;
+    border: none;
+    outline: none;
+    border: solid 1px rgb(155, 154, 154);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+  }
+  .phone-search input:hover,
+  .phone-search input:focus {
+    border: solid 1px #923f08;
+  }
+  .phone-search button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: #ae1818;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    transition: ease 0.5s all;
+  }
+  .phone-search button:hover,
+  .phone-search button:active {
+    background-color: #6b0e0e;
+  }
 }

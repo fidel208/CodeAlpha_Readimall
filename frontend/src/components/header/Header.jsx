@@ -8,11 +8,16 @@ function Header() {
       <header>
         <div className="header">
           <div className="header-top">
-            <Link>
-              <h1>
-                Readi<span>mall</span>
-              </h1>
-            </Link>
+            <div className="header-top-left">
+              <button id="menu-btn">
+                <span className="material-symbols-outlined">menu</span>
+              </button>
+              <Link>
+                <h1>
+                  Readi<span>mall</span>
+                </h1>
+              </Link>
+            </div>
             <form className="search">
               <input
                 type="search"
@@ -48,6 +53,17 @@ function Header() {
               <NavLink to={"/orders"}>Orders</NavLink>
               <NavLink to={"/contact"}>Contact</NavLink>
             </nav>
+            <form className="phone-search">
+              <input
+                type="search"
+                name="search"
+                id="search"
+                placeholder="Search for novels"
+              />
+              <button type="submit">
+                <span className="material-symbols-outlined">search</span>
+              </button>
+            </form>
           </div>
         </div>
       </header>

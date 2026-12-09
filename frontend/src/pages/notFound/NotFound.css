@@ -34,3 +34,25 @@
 .not-found button:hover {
   background-color: #6b0e0e;
 }
+
+@media (max-width: 1024px) {
+  .not-found-div {
+    width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+  .not-found-div {
+    width: 95%;
+  }
+  .not-found h1 {
+    font-size: 23px;
+  }
+  .not-found p {
+    font-size: 19px;
+  }
+  .not-found button {
+    height: 35px;
+    font-size: 14px;
+  }
+}
