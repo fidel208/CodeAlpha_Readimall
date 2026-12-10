@@ -1,0 +1,125 @@
+.shop-page {
+  padding-top: 40px;
+  min-height: 65vh;
+}
+
+.shop-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.shop-header h1 {
+  font-size: 36px;
+  margin-bottom: 4px;
+}
+
+.shop-header p {
+  color: #475569;
+}
+
+.shop-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.shop-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0 12px;
+  height: 42px;
+}
+
+.shop-search-box .material-symbols-outlined {
+  color: #64748b;
+  font-size: 20px;
+}
+
+.shop-search-box input {
+  border: none;
+  outline: none;
+  font-size: 15px;
+  width: 220px;
+}
+
+.shop-controls select {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-size: 15px;
+  color: #1e293b;
+  outline: none;
+}
+
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cat-pill {
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #334155;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.cat-pill:hover {
+  border-color: #18336d;
+  color: #18336d;
+}
+
+.cat-pill.active {
+  background-color: #18336d;
+  border-color: #18336d;
+  color: #ffffff;
+}
+
+.shop-results-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: #475569;
+  font-size: 15px;
+}
+
+.clear-filters-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  color: #ae1818;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .shop-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .shop-controls {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .shop-search-box input {
+    width: 100%;
+  }
+}

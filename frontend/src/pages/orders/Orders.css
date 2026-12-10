@@ -1,0 +1,135 @@
+.orders-page {
+  padding-top: 40px;
+  min-height: 65vh;
+}
+
+.orders-header {
+  margin-bottom: 28px;
+}
+
+.orders-header h1 {
+  font-size: 36px;
+  margin-bottom: 4px;
+}
+
+.orders-header p {
+  color: #475569;
+}
+
+.orders-loading {
+  padding: 40px;
+  text-align: center;
+  color: #475569;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.order-card-top {
+  background-color: #f8fafc;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.order-number {
+  font-weight: 700;
+  color: #18336d;
+  margin-right: 12px;
+}
+
+.order-date {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.order-status-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.order-status {
+  background-color: #dcfce7;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.order-total {
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.order-items-grid {
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.order-item-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.order-item-row img {
+  width: 52px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.order-item-row h4 {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.order-item-row p {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.order-item-row span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #18336d;
+}
+
+.order-card-footer {
+  padding: 12px 20px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.order-card-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.order-card-footer .material-symbols-outlined {
+  font-size: 17px;
+  color: #18336d;
+}

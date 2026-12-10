@@ -1,0 +1,49 @@
+.deals-page {
+  padding-top: 40px;
+  min-height: 65vh;
+}
+
+.deals-hero {
+  background: linear-gradient(135deg, #18336d 0%, #0b1f4b 100%);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 40px 32px;
+  margin-bottom: 36px;
+}
+
+.deals-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ae1818;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.deals-badge .material-symbols-outlined {
+  font-size: 16px;
+}
+
+.deals-hero h1 {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.deals-hero p {
+  color: #cbd5e1;
+  max-width: 560px;
+}
+
+@media (max-width: 768px) {
+  .deals-hero {
+    padding: 28px 20px;
+  }
+  .deals-hero h1 {
+    font-size: 28px;
+  }
+}
